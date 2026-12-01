@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}403 Forbidden{% endblock %}
+{% block content %}
+<h2>403 – Forbidden</h2>
+<p>You are not allowed to view this borrower record. You can only view your own account.</p>
+<p><a href="{{ url_for('dashboard') }}">Back to my dashboard</a></p>
+{% endblock %}
